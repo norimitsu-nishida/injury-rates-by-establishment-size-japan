@@ -1,0 +1,10 @@
+{
+  "title": "Code and data for: Fatal and reported occupational injury rates by establishment size in Japan, 2009-2025",
+  "upload_type": "software",
+  "description": "R code and raw public statistics (Japanese finalized industrial accident statistics and the Economic Census) that reproduce the fatal and reported occupational injury rates by establishment size, crude and adjusted for industry, reported in the accompanying article.",
+  "creators": [
+    {"name": "Nishida, Norimitsu", "affiliation": "FactoryHealth Inc."}
+  ],
+  "license": "MIT",
+  "keywords": ["occupational injuries", "establishment size", "Japan", "official statistics"]
+}
